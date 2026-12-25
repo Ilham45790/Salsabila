@@ -218,13 +218,16 @@ $(".bars").innerHTML = Array.from(
 /* ---------- 6. NOMOR WHATSAPP ----------
    Pakai kode negara, tanpa +, tanpa 0 di depan. Contoh: 6281234567890 */
 const WA = "";
-$("#wa").href =
-  "https://wa.me/" +
-  WA +
-  "?text=" +
-  encodeURIComponent(
-    "Halo, saya menemukan portofolio Anda dan ingin mendiskusikan kemungkinan kerja sama. Apakah Anda bersedia untuk berbincang?",
-  );
+const waLink = $("#wa");
+if (waLink) {
+  waLink.href =
+    "https://wa.me/" +
+    WA +
+    "?text=" +
+    encodeURIComponent(
+      "Halo, saya menemukan portofolio Anda dan ingin mendiskusikan kemungkinan kerja sama. Apakah Anda bersedia untuk berbincang?",
+    );
+}
 $("#yr").textContent = new Date().getFullYear();
 
 /* ---------- 7. ANIMASI MUNCUL SAAT SCROLL ---------- */
