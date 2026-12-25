@@ -49,6 +49,19 @@ const PR = [
   },
 
  {
+  t: "Social Media Management – Skinad",
+  c: "Social Media Content",
+  r: "Content Creator & Social Media Admin",
+  d: "Mengelola dua akun media sosial Skinad, menyusun content planner, serta membuat konten yang disesuaikan dengan kebutuhan komunikasi dan karakter audiens.",
+  img: "",
+  bg: "Proyek pengelolaan media sosial Skinad yang mencakup perencanaan konten dan pengelolaan dua akun media sosial.",
+  goal: "Menjaga konsistensi publikasi konten dan membantu menyampaikan informasi Skinad kepada audiens melalui media sosial.",
+  strategy: "Menyusun content planner sebagai panduan publikasi, mengembangkan ide konten, membuat materi konten, serta mengelola kebutuhan konten pada dua akun Skinad.",
+  results: "Tersusunnya perencanaan konten dan tersedianya materi konten untuk mendukung pengelolaan dua akun media sosial Skinad.",
+  docs: "",
+  },
+
+ {
   t: "Project Film Pendek",
   c: "Graphic Design",
   r: "ART DEPARTEMEN",
