@@ -58,7 +58,7 @@ const PR = [
   goal: "Menjaga konsistensi publikasi konten dan membantu menyampaikan informasi Skinad kepada audiens melalui media sosial.",
   strategy: "Menyusun content planner sebagai panduan publikasi, mengembangkan ide konten, membuat materi konten, serta mengelola kebutuhan konten pada dua akun Skinad.",
   results: "Tersusunnya perencanaan konten dan tersedianya materi konten untuk mendukung pengelolaan dua akun media sosial Skinad.",
-  docs: "",
+  docs: "https://vt.tiktok.com/ZSteQuBMV/ | https://vt.tiktok.com/ZSteQ3xt6/",
   },
 
  {
